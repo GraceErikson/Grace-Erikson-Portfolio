@@ -1,0 +1,65 @@
+---
+title: "Bird Conservancy Project"
+---
+
+# Habitat Selection of Common Nighthawks in Arapaho National Forest
+
+![](Curcposterforweb.png)
+
+## Introduction to the Project
+
+This project was completed through the Skills for Undergraduate Participation in Ecological Research (SUPER) program, where I was assigned a mentor and research project to complete over the course of two semester. At the end of the project we had the opportunity to present at the Celebrate Undergraduate Research and Creativity (CURC) event. I was partnered with the Bird Conservancy of the Rockies (BCR), and was given 4 months of acoustic data captured in the Arapaho National Forest to analyze. The intended purpose of this project was to locate Mexican Spotted Owls (MSO), but the acoustic analysis didn't capture any calls of the Mexican Spotted Owls and it was determined there were none in area. However, this acoustic data contained a significant amount of Common Nighthawk calls and presented an opportunity to understand how they behave in a forested environment away from urban areas. I chose to study habitat preferences with the parameters of distance from water source, land cover, slope, weather patterns, and canopy closure.
+
+![**Common Nighthawk**](Pasted Graphic 1.jpg){fig-align="center"}
+
+### Research Question
+
+What are Common Nighthawks preferred habitat within forested areas based on vocal activity during the 2025 summer season in the Arapaho National Forest?
+
+### Hypotheses
+
+It is hypothesized that they will utilize areas that have less than 20% canopy cover, that including open pine, mixed woods or evergreen forest. They will be heard more frequently in closer proximity to water, and in areas that have less than a 20 degree slope. Nighthawks will not be heard during heavy precipitation but will have increased calling after precipitation when insect activity increases. The null hypotheses are that there will be increased call frequency in canopy cover greater than 20%, farther away from water sources, have a higher that 20 degree slope, and will be heard during times of precipitation. Additionally, there is no available research showing if Nighthawks have a preference for aspect and that was explored in my research.
+
+### Methods
+
+First the bird conservancy conducted broadcast call surveys, which consisted of 10 minutes of playing MSO calls and 5 minutes of listening for any owls in the area. Additionally, audio recording units or ARUs were deployed in locations that did not receive broadcast surveys. ARUs recorded sound from sunset to sunrise and were at each location for a duration 7-46 days. I then processed the 2025 summer recordings through the Kaleidoscope audio software made by Wildlife Acoustics. I manually identified and labeled the sounds that were heard. Next an analysis of habitat type was done; this included a topographic, vegetative, and canopy cover assessment. Habitat assessment was completed using feature layers for land cover canopy cover, and a digital elevation model (DEM) of the study area on ARCGIS. Finally, an analysis on weather was completed using precipitation data produced by the National Oceanic and Atmospheric Administration (NOAA). All variables were then cross examined with frequency of calls to determine if any variable had an impact in increased calls.
+
+## Placement of ARUs
+
+![](Call Sites.jpg){fig-align="center"}
+
+### Findings
+
+Findings suggest that precipitation events have the most significant impact on vocalization frequency for Common Nighthawks in forested areas. Additionally, there was a strong preference of canopy closure greater than 20% which proved the hypothesis to be false. Furthermore, and contradictory to the hypothesis, there was a significant number of calls in areas with a slope of greater than 20 degrees this suggesting they have a preference greater slopes. However, it is known that Nighthawks prefer flat surfaces/ground to nest on so this could indicate hunting habitat preferences differ. This study also showed a preference of habitats that face north and northwest. There was a limitation of only a couple of summer months from the 2025 season, and it is suggested that further studies cover at least one full year, to fully understand utilization of habitat during different seasons. Additionally, more studies should be conducted to understand the difference of preferred hunting habitat and nesting habitat. Furthermore, all points were within 225m of water, which impacts insect density a moderate amount. Additional studies should include points that are up to 1500 m from water which is still within the range of some long-distance dispersion insects like the caddisfly to determine the distance at which insects impact habitat preference. This study was also setup to capture MSO calls, therefore, further studies should place ARUs in a variety of forested and non-forested areas to understand the full depth of habitat use.
+
+## Figures
+
+#### Call Frequency
+
+![](Call Frequency.jpg){fig-align="center"}
+
+#### Precipitation Impacts
+
+::: {layout-ncol="2"}
+![](Average Precipitaion (inches) (June 5-July 23, 2025).jpg)![](callsperdat.jpeg)
+:::
+
+#### Proximity to Water
+
+![](Proximity to.jpg){fig-align="center"}
+
+#### Land Cover
+
+![](and Cover.jpg){fig-align="center"}
+
+#### Canopy Cover
+
+![](OCOP 223.jpg){fig-align="center"}
+
+#### Aspect
+
+![](Aspect.jpg){fig-align="center"}
+
+#### Slope
+
+![](Ma o.jpg){fig-align="center"}

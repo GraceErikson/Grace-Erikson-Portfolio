@@ -8,12 +8,12 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+     
 
 format:
   html:
     theme:
-      - cosmo
+      - solar
       - brand
     css: styles.css
     toc: true

@@ -1,6 +1,13 @@
 ---
 title: "Grace Erikson Portfolio"
+image: Profilepicture.jpeg
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: rounded
+  links:
+   - text: LinkedIn
+      href: https://www.linkedin.com/in/grace-erikson/
+    - text: GitHub
+      href: https://github.com/GraceErikson
 ---
-
-```{}
-```
