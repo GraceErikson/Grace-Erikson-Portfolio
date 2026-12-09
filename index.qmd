@@ -4,10 +4,18 @@ image: Profilepicture.jpeg
 about:
   template: trestles
   image-shape: rounded
-  image-width: rounded
-  links:
-   - text: LinkedIn
+  image-width: 15em
+  links: 
+    - text: LinkedIn
       href: https://www.linkedin.com/in/grace-erikson/
     - text: GitHub
       href: https://github.com/GraceErikson
 ---
+
+# [About]{.underline}
+
+Hi! My name is Grace Erikson (she/her/hers), and I am currently working toward my professional science master’s in water resources at Colorado State University. I am interested in researching best land management practices focusing on water resources. I would like to help contribute to the prosperity of Colorado waters and help the community around me thrive. I enjoy being able to combine environmental science with social science and collaborate with the people around me to find solutions to pressing issues.
+
+The majority of my research projects at CSU have centered around how to sustainably manage our land and resources for future generations. Additionally, I have completed projects with The Bird Conservancy of the Rockies, and the Sustainable Elephants and Ecosystems Collaborative Community (SEECC).
+
+This site displays a number of projects I have completed while attending CSU.

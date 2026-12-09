@@ -8,6 +8,9 @@ website:
     left:
       - href: index.qmd
         text: Home
+      - BirdConservancyProject.qmd
+      - Natureresources.qmd
+      - SEECC.qmd
      
 
 format:

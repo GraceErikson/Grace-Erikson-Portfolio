@@ -1,0 +1,25 @@
+---
+title: "Natural Resource Communication Projects"
+---
+
+# Communication Projects
+
+During my time in the Ecosystem Science and Sustainability program I created multiple communication pieces that help explain environmental occurrences. This includes a poster, scientific article, and informational video. Each project is based off a scientific article on the topic and is properly cited. By portraying this scientific information in different formats I learned how to communicate information to different audiences and produced polished deliverable. These projects focus on different management strategies that have been implemented to help adapt to the changing climate.
+
+## How Forests Respond to Climate Stress
+
+This Informational poster focuses on how droughts impact forest health, and how to improve management techniques to improve forest resilience. The study it is referencing looked at whether tree density is more important than functional traits, it was found that functional trait are more effective in creating a resilient forest.
+
+![](Poster.gif){fig-align="center"}
+
+# Scientific Article
+
+Adapting to a Changing Environment is an article I wrote describing the study done by Gaurav Singh and his colleagues that looked into different adaptation methods people can implement as a response to drought and a more variable climate. They focused on improving management of the land to increase soil and water quality and retention to improve ecosystem stability. Check dams, contour bunding, mulch, and agroforestry techniques were used to accomplish this goal. It was discovered that these methods did improve the soil chemistry, water retention, and crop yield in the area.
+
+![](Firstsa.jpg)
+
+![](images/clipboard-2969134155.png)
+
+![](images/clipboard-4106224681.png)
+
+![](images/clipboard-2625253994.png)

@@ -41,7 +41,7 @@ Findings suggest that precipitation events have the most significant impact on v
 #### Precipitation Impacts
 
 ::: {layout-ncol="2"}
-![](Average Precipitaion (inches) (June 5-July 23, 2025).jpg)![](callsperdat.jpeg)
+![](Average Precipitaion (inches) (June 5-July 23, 2025).jpg)![](callsperdat.jpeg){width="692"}
 :::
 
 #### Proximity to Water

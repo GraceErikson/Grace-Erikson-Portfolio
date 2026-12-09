@@ -1,0 +1,43 @@
+---
+title: "SEECC Project"
+---
+
+# Learning to Live in Harmony with Elephants in Tutume District, Botswana
+
+The Sustainable Elephants and Ecosystems Collaborative (SEECC) is a newly established non-governmental organization (NGO) operating out of the Tutume District in northeastern Botswana, where a herd of elephants numbering around 150 individuals threatens human livelihoods and wellbeing due to unprecedented migration. In combination with social inequities, land use change, and rapid changes in wildlife behavior, the district’s rural setting has left communities undersupported and at risk of physical and economic risk due to elephant presence. SEECC conducted workshops teaching different techniques that help limit human-elephant conflict, surveys were conducted before and after to see community values and understand if the workshops were effective. SEECC required help raising awareness of its goals in fostering human-elephant coexistence and analyzing data from community workshops.
+
+In this project I was tasked with analyzing the human-elephant conflict workshop survey data, and completing analysis of quantitative and qualitative data from the surveys conducted. The quantitative data was a set of questions that were answered with a likert scale. To analyze it I tallied all the answers and made figures showing how the answers were distributed. The qualitative analysis was more in depth and began with reading through responses and identifying main concerns and themes. This information was organized into a codebook and tested on surveys from different villages. Once it was proven to work a full assessment was conducted and each answer was coded corresponding with the codebook. Figures were made from those codes and demonstrated an improvement in knowledge of how to limit contact with elephants along with a deeper appreciation for elephants.
+
+Below is the final codebook, examples of how I conducted coding, and examples of figures created in this project:
+
+## Codebook
+
+![](images/clipboard-1297630282.png)
+
+![](images/clipboard-3647242182.png){fig-align="center" width="1112"}
+
+![![](images/clipboard-3626163439.png)](images/clipboard-2431596903.png)
+
+![![](images/clipboard-1091483328.png)](images/clipboard-920294954.png)
+
+## Conducting Coding
+
+![](codeexample.png)
+
+## Coding Figures
+
+### Qualitative Data:
+
+These two figures show two different villages Nkange and Senete, and their views on protecting humans over elephants before and after the workshop. For Nkange in the pre workshop survey the majority stated that people should be protected over elephant, but in the post survey more people valued protecting both. This showed that the workshop help inform people about the value of adapting and finding ways that both can coexist. A similar occurrence happened in Senete as well.
+
+![![](images/clipboard-3990305813.png)](images/clipboard-3698022318.png)
+
+### Qualitative Data:
+
+This data shows the community values when it came to views of elephants. In the pre workshop a significant amount of responses stated that they value human life over elephants, some stated that they valued their property over elephants, some said they value elephants but only for the economic gain that they bring to the region, and others stated that they value coexistence with elephants. In the post survey the amount of people who valued coexistence increased, the amount who only valued human life decreased, and those who valued the economic gain stayed consistent.
+
+![](figurequal2.png)
+
+This figure shows what was learned through the workshops. People learned different techniques to limit human elephant conflict like planting averse crops, putting beehive fences around their property, and using alarms or fire to deter them. Others learned more about elephants biology and behavioral patterns, along with their importance to the local economy. Finally, People learned the importance of coexisting with elephants in their communities.
+
+![](images/clipboard-3229413881.png)
